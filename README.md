@@ -37,6 +37,10 @@ The first is a front and a back. The second makes two cards, one in each directi
 
 It's the same card format the Obsidian Spaced Repetition plugin uses, so a deck written for that plugin should work as is.
 
+## License
+
+The decks are in the public domain under [CC0](LICENSE), so use them however you like. A deck you add in a PR goes under the same license.
+
 ## Help
 
 If something isn't working, or you have an idea, [open an issue](https://github.com/bumpynux/otra-vez-decks/issues) and I'll take a look.
