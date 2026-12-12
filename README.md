@@ -1,0 +1,46 @@
+# Otra Vez decks
+
+A few decks for Otra Vez, a flashcard app for iPhone. A deck is a plain Markdown file, so you can read one here before you import it.
+
+## Import a deck
+
+1. Copy a link from this repo. The link to the `decks` folder brings in every deck, and a link to one file brings in just that one.
+2. In Otra Vez, tap the plus button, then "Import a deck".
+3. Paste the link and tap "Import from GitHub".
+
+The link for the whole folder is https://github.com/bumpynux/otra-vez-decks/tree/main/decks
+
+## What's here
+
+- [`Spanish.md`](decks/Spanish.md) is basic Spanish. Greetings, getting around, food, numbers, and a little grammar.
+- [`HTTP.md`](decks/HTTP.md) covers methods, status codes, and headers, plus a few cards that ask you to write a whole request.
+
+These are mostly examples to start from. I'll add more as I make them, and I'd love to see yours too. PRs are welcome, for a new deck or a fix to one that's here.
+
+## Make your own
+
+A deck is a text file that ends in `.md`, with a blank line between cards. Here are the four kinds of card.
+
+```markdown
+Hello::Hola
+
+Water:::Agua
+
+The default port for HTTPS is ==443==.
+
+What does a 404 mean?
+?
+The server could not find what you asked for.
+```
+
+The first is a front and a back. The second makes two cards, one in each direction. The third hides the marked word. The last one is for a front or back that needs more than one line.
+
+It's the same card format the Obsidian Spaced Repetition plugin uses, so a deck written for that plugin should work as is.
+
+## Help
+
+If something isn't working, or you have an idea, [open an issue](https://github.com/bumpynux/otra-vez-decks/issues) and I'll take a look.
+
+## Privacy
+
+The app doesn't collect anything about you. The details are in [PRIVACY.md](PRIVACY.md).
