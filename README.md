@@ -47,4 +47,4 @@ If something isn't working, or you have an idea, [open an issue](https://github.
 
 ## Privacy
 
-The app doesn't collect anything about you. The details are in [PRIVACY.md](PRIVACY.md).
+The app doesn't collect anything about you. The details are in the [privacy policy](https://otravez.ryancowl.es/privacy/).
