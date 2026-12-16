@@ -16,6 +16,10 @@ The link for the whole folder is https://github.com/bumpynux/otra-vez-decks/tree
 - [`HTTP.md`](decks/HTTP.md) covers methods, status codes, and headers, plus a few cards that ask you to write a whole request.
 - [`World Capitals.md`](decks/World%20Capitals.md) has the capital of all 193 members of the United Nations, sorted by continent.
 - [`Chemical Elements.md`](decks/Chemical%20Elements.md) is all 118 elements and their symbols, in both directions.
+- [`Spanish Verbs.md`](decks/Spanish%20Verbs.md) is the irregular verbs that come up the most, in the present and the past.
+- [`Linux Commands.md`](decks/Linux%20Commands.md) is the commands for files, searching, permissions, and seeing what's running.
+- [`Git.md`](decks/Git.md) is everyday Git. Branches, working with a server, and how to undo things.
+- [`Morse Code.md`](decks/Morse%20Code.md) is every letter and number, in both directions.
 
 These are mostly examples to start from. I'll add more as I make them, and I'd love to see yours too. PRs are welcome, for a new deck or a fix to one that's here.
 
