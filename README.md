@@ -15,8 +15,7 @@ The link for the whole folder is https://github.com/bumpynux/otra-vez-decks/tree
 - [`Spanish.md`](decks/Spanish.md) is basic Spanish. Greetings, getting around, food, numbers, and a little grammar.
 - [`HTTP.md`](decks/HTTP.md) covers methods, status codes, and headers, plus a few cards that ask you to write a whole request.
 - [`World Capitals.md`](decks/World%20Capitals.md) has the capital of all 193 members of the United Nations, sorted by continent.
-- [`Git.md`](decks/Git.md) is everyday Git. Branches, working with a server, and how to undo things.
-- [`NATO Alphabet.md`](decks/NATO%20Alphabet.md) is Alfa to Zulu, in both directions.
+- [`Greek Alphabet.md`](decks/Greek%20Alphabet.md) is alpha to omega, in both directions.
 
 These are mostly examples to start from. I'll add more as I make them, and I'd love to see yours too. PRs are welcome, for a new deck or a fix to one that's here.
 
